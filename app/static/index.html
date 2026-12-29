@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Demo Support Agent</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="logo">N</div>
+          <div>
+            <h1>Demo Support</h1>
+            <p>Knowledge · Memory · APIs</p>
+          </div>
+        </div>
+        <button id="newChatBtn" class="primary">New conversation</button>
+        <label class="field">
+          Customer ID
+          <input id="customerId" type="text" placeholder="CUS-1001" />
+        </label>
+        <div class="status-card" id="statusCard">Checking service…</div>
+        <h2>Recent sessions</h2>
+        <ul id="sessionList" class="session-list"></ul>
+      </aside>
+
+      <main class="chat">
+        <header class="chat-header">
+          <div>
+            <h2 id="chatTitle">How can we help?</h2>
+            <p id="chatMeta">Ask about billing, orders, account access, or the API.</p>
+          </div>
+          <span id="modeBadge" class="badge">demo</span>
+        </header>
+
+        <section id="messages" class="messages">
+          <article class="welcome">
+            <h3>Try a few prompts</h3>
+            <div class="chips">
+              <button data-prompt="How do I reset my password?">Reset password</button>
+              <button data-prompt="Where is my order ORD-10021?">Track order</button>
+              <button data-prompt="Look up customer aisha.rahman@example.com">Customer lookup</button>
+              <button data-prompt="What are the API rate limits for the Pro plan?">API limits</button>
+              <button data-prompt="Please open a ticket because my invoice looks wrong.">Open ticket</button>
+            </div>
+          </article>
+        </section>
+
+        <form id="chatForm" class="composer">
+          <textarea
+            id="messageInput"
+            rows="2"
+            placeholder="Describe the issue, include an order ID, or ask a product question…"
+            required
+          ></textarea>
+          <button type="submit" class="primary">Send</button>
+        </form>
+      </main>
+    </div>
+    <script src="/static/app.js"></script>
+  </body>
+</html>
